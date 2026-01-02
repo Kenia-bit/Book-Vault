@@ -1,0 +1,9 @@
+<h2>Tests</h2>
+<script src="scripts/storage.js"></script>
+<script src="scripts/state.js"></script>
+<script>
+  console.assert(loadBooks().length >= 0, "Books loaded");
+  const testBook = {id: 999, title:"Test", author:"Me", pages:1, tag:"Demo", dateAdded:"2026-01-02"};
+  addBook(testBook);
+  console.assert(loadBooks().some(b=>b.id===999), "Book added");
+</script>
